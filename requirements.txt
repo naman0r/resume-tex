@@ -1,0 +1,4 @@
+google-genai
+click
+pydantic
+python-dotenv
