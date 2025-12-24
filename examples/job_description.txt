@@ -1,0 +1,16 @@
+Job Title: Senior Software Engineer (AI/ML)
+
+Description:
+We are looking for a talented Senior Software Engineer to join our AI team. You will be responsible for building and deploying machine learning models to production.
+
+Requirements:
+- Strong proficiency in Python.
+- Experience with cloud platforms (AWS or GCP).
+- Experience with LLMs and Generative AI.
+- Knowledge of containerization (Docker, Kubernetes).
+- Ability to work in a fast-paced startup environment.
+- Good communication skills.
+
+Bonus:
+- Experience with React or frontend development.
+- Open source contributions.
