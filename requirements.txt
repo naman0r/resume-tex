@@ -1,4 +1,6 @@
-google-genai
-click
-pydantic
+google-genai==1.56.0
+click==8.1.8
+pydantic==2.12.5
 python-dotenv
+google-auth==2.45.0
+anyio==4.12.0
