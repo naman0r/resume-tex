@@ -5,3 +5,7 @@ __pycache__/
 .env
 venv/
 output/
+prompts.md
+src/resume_tex.egg-info
+context.md
+personal/
