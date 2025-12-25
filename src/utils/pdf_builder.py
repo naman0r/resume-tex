@@ -24,7 +24,7 @@ def build_pdf(tex_file_path: str, output_dir: str = "output"):
     
     try:
         result = subprocess.run(
-            ['pdflatex', '-output-directory', str(out_path), str(tex_path)],
+            ['pdflatex', '-interaction=nonstopmode', '-output-directory', str(out_path), str(tex_path)],
             check=True,
             capture_output=True,
             text=True
